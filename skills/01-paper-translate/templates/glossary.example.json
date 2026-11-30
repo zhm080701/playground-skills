@@ -1,0 +1,12 @@
+{
+  "case_id": "example-hep-th-9711200",
+  "note": "示例术语表：src 为原文写法，zh 为锁定译名，scope=locked 的条目参与强制校验。",
+  "terms": [
+    {"src": "supergravity", "zh": "超引力", "note": "统一译名，不写“超重力”", "scope": "locked", "first_page": 2},
+    {"src": "conformal", "zh": "共形", "note": "含 conformal field theory → 共形场论", "scope": "locked", "first_page": 2},
+    {"src": "brane", "zh": "膜", "note": "单数形式；D3 branes 写作 D3 膜", "scope": "locked", "first_page": 2},
+    {"src": "M-theory", "zh": "M 理论", "note": "保留字母 M，后接空格", "scope": "locked", "first_page": 2},
+    {"src": "supersymmetry", "zh": "超对称", "note": "", "scope": "locked", "first_page": 3},
+    {"src": "AdS", "zh": "AdS", "note": "不译；AdSp+2、AdS5 保持原写法", "scope": "locked", "first_page": 2}
+  ]
+}

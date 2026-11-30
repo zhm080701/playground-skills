@@ -1,0 +1,177 @@
+{
+  "_note": "示例（example）：本文件用于演示 deck_spec 的结构与调用方式，跑在公开论文 arXiv:hep-th/9711200 上。它不是任何正式案例的结果，也不应被当作正式案例答案。",
+  "deck": {
+    "case_id": "example-hep-th-9711200",
+    "title": "The Large N Limit of Superconformal Field Theories and Supergravity",
+    "subtitle": "Juan Maldacena · Harvard University · HUTP-97/A097",
+    "venue": "hep-th/9711200v3 (1998)",
+    "language": "zh",
+    "slide_limit": 10,
+    "theme": {
+      "accent": "1F4E79",
+      "ink": "1A1A1A",
+      "muted": "6B6B6B",
+      "bg": "FFFFFF"
+    }
+  },
+  "slides": [
+    {
+      "slide_id": "S01",
+      "layout": "title",
+      "claim": "The Large N Limit of Superconformal Field Theories and Supergravity",
+      "bullets": [],
+      "evidence": [
+        {
+          "kind": "section",
+          "ref": "标题页",
+          "page": 1,
+          "quote": "The Large N Limit of Superconformal field theories and supergravity"
+        }
+      ],
+      "notes": {
+        "say": "今天讲一篇把规范场论和引力放在同一张图里的工作。",
+        "transition": "先看它想解决什么问题。",
+        "backup": "文章编号 hep-th/9711200，1998 年 1 月定稿。"
+      }
+    },
+    {
+      "slide_id": "S02",
+      "layout": "claim_text",
+      "claim": "问题：大 N 规范场论能不能用超引力来描述",
+      "bullets": [
+        "此前的主流做法是从弦/M 理论取各种极限来导出量子场论",
+        "本文换一条路：把膜上的理论与体引力退耦",
+        "聚焦共形不变的理论，非共形情形可类似处理"
+      ],
+      "evidence": [
+        {
+          "kind": "section",
+          "ref": "§1 General idea",
+          "page": 2,
+          "quote": "In this paper we consider theories that are obtained by decoupling theories on branes from gravity."
+        }
+      ],
+      "notes": {
+        "say": "注意这是方向上的反转：不是从弦论推出场论，而是把场论当成引力的等价描述来用。",
+        "transition": "具体先从一个最干净的例子开始。",
+        "backup": "作者强调共形不变只是选取的主线，非共形可套同一套分析。"
+      }
+    },
+    {
+      "slide_id": "S03",
+      "layout": "claim_text",
+      "claim": "D3 膜的低能极限给出 N=4 U(N) 超杨–米尔斯",
+      "bullets": [
+        "取 IIB 弦论，弦耦合 g 固定",
+        "N 张平行 D3 膜，间距记为 r",
+        "低能下膜上理论与体解耦",
+        "改为固定能量、令 α′→0，U 保持有限"
+      ],
+      "evidence": [
+        {
+          "kind": "section",
+          "ref": "§2 D3 branes",
+          "page": 3,
+          "quote": "We start with type IIB string theory with string coupling g, which will remain fixed."
+        }
+      ],
+      "notes": {
+        "say": "这里的关键操作是取极限的顺序：先固定能量，再让 α′ 趋零。",
+        "transition": "极限取对了，才能谈超引力解可不可信。",
+        "backup": "U 的量纲是质量，后文会把它解释成能标。"
+      }
+    },
+    {
+      "slide_id": "S04",
+      "layout": "claim_text",
+      "claim": "超引力解可信的区间是 gN ≫ 1",
+      "bullets": [
+        "5-形式场强在 5-球上的通量量子化，因此半径量子化",
+        "大 N 时近似为十维平坦空间",
+        "条件要求大 N，而不是大 g"
+      ],
+      "evidence": [
+        {
+          "kind": "formula",
+          "ref": "式 (2.4) 附近",
+          "page": 4,
+          "quote": "We can trust the supergravity solution when gN ≫ 1"
+        }
+      ],
+      "notes": {
+        "say": "这一条是全文的地基：可信区间和耦合常数的强弱正好错开。",
+        "transition": "于是两侧各自在自己擅长的区间里算，再对起来。",
+        "backup": "若 g>1，条件写成 N/g ≫ 1，仍然是大 N。"
+      }
+    },
+    {
+      "slide_id": "S05",
+      "layout": "claim_text",
+      "claim": "核心猜想：AdS₅×S⁵ 上的 IIB 弦论对偶于 4 维 N=4 U(N) SYM",
+      "bullets": [
+        "两侧超对称群相同，都是 3+1 维超共形群",
+        "这是一种强–弱耦合的对应",
+        "只有在 large N 时才非平凡"
+      ],
+      "evidence": [
+        {
+          "kind": "section",
+          "ref": "§2 猜想段",
+          "page": 5,
+          "quote": "We are led to the conjecture that Type IIB string theory on"
+        }
+      ],
+      "notes": {
+        "say": "把它叫作新的对偶形式，是因为一侧是大 N 场论，另一侧是某背景上的弦论。",
+        "transition": "接下来看这套对应能回答什么，以及哪里还答不了。",
+        "backup": "文中用 Higgsing U(N)→U(N−1)×U(1) 说明猜想在大 N 下给出可检验的预言。"
+      }
+    },
+    {
+      "slide_id": "S06",
+      "layout": "claim_text",
+      "claim": "未解问题：极端 Reissner–Nordström 黑洞",
+      "bullets": [
+        "作者自述该节较粗略，且含一个未解之谜",
+        "疑点与系统基态熵过大有关",
+        "若解开，或可给出四维非紧致情形下 M/弦理论的非微扰定义"
+      ],
+      "evidence": [
+        {
+          "kind": "section",
+          "ref": "§5.2",
+          "page": 16,
+          "quote": "This section is more sketchy and contains an unresolved puzzle, so the reader will not miss much if he skips it."
+        }
+      ],
+      "notes": {
+        "say": "这一段是全文最诚实的部分：作者自己标了未解决。",
+        "transition": "最后收一下全文的结论。",
+        "backup": "该情形下出现 AdS₂ 因子，与二维 CFT 的对应尚未闭合。"
+      }
+    },
+    {
+      "slide_id": "S07",
+      "layout": "claim_text",
+      "claim": "结论：大 N 极限把场论与超引力连成一片",
+      "bullets": [
+        "从弦论导出多类场论，并在大 N 下找到超引力激发",
+        "方案覆盖五个（将来或许四个）非紧致维度",
+        "可推广到非共形理论，如 NS5 膜上的理论"
+      ],
+      "evidence": [
+        {
+          "kind": "section",
+          "ref": "§6 Discussion",
+          "page": 17,
+          "quote": "By deriving various field theories from string theory and considering their large N limit we have shown that they contain in their Hilbert space excitations describing supergravity on various spacetimes."
+        }
+      ],
+      "notes": {
+        "say": "一句话收束：场论的 Hilbert 空间里已经装着超引力。",
+        "transition": "谢谢，欢迎提问。",
+        "backup": "作者在讨论里还提出把共形场论放到欧氏空间、对应 de Sitter 的方向。"
+      }
+    }
+  ]
+}

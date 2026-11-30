@@ -1,0 +1,18 @@
+{
+  "_note": "示例（example）：演示 translations.json 的结构，只有两条，且不是任何正式案例的结果。",
+  "case_id": "example-hep-th-9711200",
+  "translations": [
+    {
+      "block_id": "p2b01",
+      "zh": "1. 总体思路",
+      "notes": "节标题，保留编号样式。",
+      "status": "ok"
+    },
+    {
+      "block_id": "p2b02",
+      "zh": "过去几年里，通过取弦论或 M 理论的种种极限来导出量子场论，是一条极为多产的路径。",
+      "notes": "“fruitful”取“多产”，与生物学无关；句式按中文习惯前置条件。",
+      "status": "ok"
+    }
+  ]
+}
